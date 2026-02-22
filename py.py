@@ -70,7 +70,7 @@ def fetch_promocodes():
         return []
 
 def main():
-    interval = # Inserisci in base alle prefernze tempo x il ciclo
+    interval = # Inserisci in base alle preferenze tempo x il loop
     
     try:
         while True:
